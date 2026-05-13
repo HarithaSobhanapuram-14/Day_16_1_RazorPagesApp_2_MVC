@@ -1,0 +1,24 @@
+﻿@page "{id:int}"
+@model Assignment1_RazorPagesApp.Pages.Products.DetailsModel
+
+<h2>Product Details</h2>
+
+@if (Model.Product != null)
+{
+    <h3>@Model.Product.Name</h3>
+    <p>@Model.Product.Description</p>
+
+    <h4>Categories</h4>
+    <ul>
+        @foreach (var category in Model.Product.Categories)
+        {
+            <li>@category.CategoryName</li>
+        }
+    </ul>
+}
+else
+{
+    <p>Product not found.</p>
+}
+
+<a asp-page="/Products/Index">Back to Products</a>

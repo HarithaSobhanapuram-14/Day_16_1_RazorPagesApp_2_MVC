@@ -1,0 +1,21 @@
+﻿@model Assignment1_RazorPagesApp.Models.Product
+
+<div style="border:1px solid gray; padding:10px; margin:10px;">
+    <h3>@Model.Name</h3>
+
+    <p>@Model.Description</p>
+
+    <b>Categories:</b>
+
+    <ul>
+        @foreach (var category in Model.Categories)
+        {
+            <li>@category.CategoryName</li>
+        }
+    </ul>
+
+    <a asp-page="/Products/Details"
+           asp-route-id="@Model.ProductID">
+        View Details
+    </a>
+</div>

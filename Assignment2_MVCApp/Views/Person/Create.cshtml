@@ -1,0 +1,41 @@
+﻿@model Assignment2_MVCApp.Models.Person
+
+<h2>User Form</h2>
+
+<form asp-action="Create" method="post">
+
+    <label>First Name</label>
+    <input asp-for="FirstName" />
+
+    <br /><br />
+
+    <label>Last Name</label>
+    <input asp-for="LastName" />
+
+    <br /><br />
+
+    <label>Age</label>
+    <input asp-for="Age" />
+
+    <br /><br />
+
+    <h3>Address Details</h3>
+
+    <label>Street</label>
+    <input asp-for="Address.Street" />
+
+    <br /><br />
+
+    <label>City</label>
+    <input asp-for="Address.City" />
+
+    <br /><br />
+
+    <label>Zip Code</label>
+    <input asp-for="Address.ZipCode" />
+
+    <br /><br />
+
+    <button type="submit">Submit</button>
+
+</form>

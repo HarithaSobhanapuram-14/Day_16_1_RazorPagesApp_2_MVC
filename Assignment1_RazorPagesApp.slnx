@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Assignment1_RazorPagesApp/Assignment1_RazorPagesApp.csproj" />
+  <Project Path="Assignment2_MVCApp/Assignment2_MVCApp.csproj" />
+</Solution>
